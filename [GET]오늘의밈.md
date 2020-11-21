@@ -11,6 +11,9 @@ Content-Type: application/json
 ```
 
 ### Response
+
+### 성공
+
 ```
 {
     "status": 200,
@@ -60,3 +63,5 @@ Content-Type: application/json
     ]
 }
 ```
+
+### 실패
