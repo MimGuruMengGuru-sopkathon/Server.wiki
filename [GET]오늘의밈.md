@@ -63,5 +63,3 @@ Content-Type: application/json
     ]
 }
 ```
-
-### 실패
