@@ -7,7 +7,7 @@
   - [[GET]키워드별 추천 API](https://github.com/MimGuruMengGuru-sopkathon/Server/wiki/%5BGET%5D키워드별-추천-API)
 
 - Search
-  - [[GET]검색 API]()
+  - [[GET]검색 API](https://github.com/MimGuruMengGuru-sopkathon/Server/wiki/%5BGET%5D검색-API)
 
 - Detail
   - [[GET]상세 API]()
