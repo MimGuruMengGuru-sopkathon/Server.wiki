@@ -10,7 +10,7 @@
   - [[GET]검색 API](https://github.com/MimGuruMengGuru-sopkathon/Server/wiki/%5BGET%5D검색-API)
 
 - Detail
-  - [[GET]상세 API]()
+  - [[GET]디테일 API](https://github.com/MimGuruMengGuru-sopkathon/Server/wiki/%5BGET%5D디테일-API)
 
 
 
