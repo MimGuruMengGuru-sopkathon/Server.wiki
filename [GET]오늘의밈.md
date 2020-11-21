@@ -11,7 +11,7 @@ Content-Type: application/json
 ```
 
 ### Response
-'''
+```
 {
     "status": 200,
     "success": true,
@@ -59,4 +59,4 @@ Content-Type: application/json
         }
     ]
 }
-'''
+```
